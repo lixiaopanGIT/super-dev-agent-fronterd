@@ -84,8 +84,8 @@ const originItems = [
   },
   {
     key: 'others',
-    label: h('a', { href: '', target: '_blank' }, '代码审核'),
-    title: '代码审核',
+    label: h('a', { href: 'https://zread.ai', target: '_blank' }, '源码解读'),
+    title: '源码解读',
   },
 ]
 
